@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <script>
+      const localTheme = localStorage.getItem('theme')
+      const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+      window.initialTheme = localTheme === 'light' || localTheme === 'dark' ? localTheme : systemTheme
+      document.documentElement.setAttribute('data-theme', window.initialTheme)
+    </script>
+    <title>Surmon.me</title>
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://go.surmon.me" crossorigin />
+    <link rel="preconnect" href="https://api.surmon.me" crossorigin />
+    <link rel="preconnect" href="https://static.surmon.me" crossorigin />
+    <link rel="preconnect" href="https://cdn.surmon.me" crossorigin />
+    <link rel="preconnect" href="https://cdn.surmon.cn" crossorigin />
+    <link rel="preconnect" href="https://at.alicdn.com" crossorigin />
+    <!-- Prefetch -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="//www.google-analytics.com" />
+    <!-- Icons -->
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="author" type="text/plain" href="/humans.txt" />
+    <!-- Meta infos -->
+    <meta name="author" content="Surmon" />
+    <meta name="apple-mobile-web-app-title" content="Surmon.me" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no,email=no,address=no" />
+    <!-- Client entry -->
+    <script type="module" crossorigin src="/index-Duse0EPk.js"></script>
+    <link rel="modulepreload" crossorigin href="/vendor-C20d9GK7.js">
+    <link rel="modulepreload" crossorigin href="/sentry-DTYUMVrv.js">
+    <link rel="stylesheet" crossorigin href="/index-BripfD51.css">
+  </head>
+  <body>
+    <div id="app"><!--app-html--></div>
+  </body>
+</html>

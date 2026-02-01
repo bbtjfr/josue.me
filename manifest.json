@@ -1,0 +1,40 @@
+{
+  "_mapbox-gl-BItms9W2.js": {
+    "file": "mapbox-gl-BItms9W2.js",
+    "name": "mapbox-gl",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-C20d9GK7.js"
+    ]
+  },
+  "_sentry-DTYUMVrv.js": {
+    "file": "sentry-DTYUMVrv.js",
+    "name": "sentry"
+  },
+  "_vendor-C20d9GK7.js": {
+    "file": "vendor-C20d9GK7.js",
+    "name": "vendor",
+    "isDynamicEntry": true
+  },
+  "index.html": {
+    "file": "index-Duse0EPk.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_vendor-C20d9GK7.js",
+      "_sentry-DTYUMVrv.js"
+    ],
+    "dynamicImports": [
+      "_vendor-C20d9GK7.js",
+      "_mapbox-gl-BItms9W2.js"
+    ],
+    "css": [
+      "index-BripfD51.css"
+    ]
+  },
+  "node_modules/.pnpm/mapbox-gl@3.18.1/node_modules/mapbox-gl/dist/mapbox-gl.css": {
+    "file": "mapbox-gl-V3smlL-h.css",
+    "src": "node_modules/.pnpm/mapbox-gl@3.18.1/node_modules/mapbox-gl/dist/mapbox-gl.css"
+  }
+}
